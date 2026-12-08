@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Package and build output
+*.egg-info/
+build/
+dist/
+*.so
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# C/C++ build output
+*.o
+*.obj
+*.a
+*.d
+
+# Model checkpoints and generated assets
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+*.glb
+*.npz
+
+# Generated output and local data
+outputs/
+demo_outputs/
+checkpoints/
+tensorboard_*/
+screenshots/
+DATA/
+tests/
+morph/data/
+morph/frames.gif
