@@ -56,3 +56,7 @@ DATA/
 tests/
 morph/data/
 morph/frames.gif
+
+# External VGGT-omega repositories
+models/VGGT-omega/
+models/vggt-omega-to-colmap/
